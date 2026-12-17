@@ -34,6 +34,18 @@ const projects = [
     tech: ["REACT", "TAILWIND"],
     link: "https://weatherapp-alif.vercel.app/",
   },
+  {
+    title: "CALCULATOR APP",
+    image: "calculator-img.png",
+    tech: ["REACT", "TAILWIND"],
+    link: "https://kalkulator-sederhana-inky.vercel.app/",
+  },
+  {
+    title: "WEB KODEINTEKNO",
+    image: "kodeintekno-img.png",
+    tech: ["NEXTJS", "TAILWIND", "TYPESCRIPT"],
+    link: "https://www.kodeintekno.com/",
+  },
   // Tambah lebih banyak data sesuai kebutuhan
 ];
 
